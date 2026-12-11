@@ -4,6 +4,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#07070d" />
+    <link rel="canonical" href="https://mhkh-stock.github.io/portfolio/" />
     <meta name="description" content="Muhammad Hashir — Data Analyst (Python · SQL · Power BI). CS student at UET Peshawar. 70+ data projects with pipelines, data-quality checks and dashboards, plus live web apps used across Pakistan." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://mhkh-stock.github.io/portfolio/" />
@@ -48,6 +50,8 @@
         color-scheme:light;
       }
       *{box-sizing:border-box}
+      .skip-link{position:absolute;left:-9999px;top:0;background:var(--card);color:var(--text);padding:10px 16px;z-index:200;border-radius:0 0 10px 0}
+      .skip-link:focus{left:0}
       html{scroll-behavior:smooth;scroll-padding-top:96px;overflow-x:clip}
       body{
         margin:0;background:var(--bg);color:var(--text);
@@ -285,7 +289,7 @@
         radial-gradient(420px 200px at 85% -10%,rgba(255,255,255,.22),transparent 60%),
         radial-gradient(300px 180px at 8% 115%,rgba(255,255,255,.12),transparent 60%)}
       .cover .cover-tag{position:absolute;top:16px;left:20px;font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.75);z-index:1}
-      .cover h3{color:#fff;font-size:1.55rem;font-weight:800;position:relative;z-index:1;text-shadow:0 2px 14px rgba(0,0,0,.25)}
+      .cover .cover-title{color:#fff;font-size:1.55rem;font-weight:800;position:relative;z-index:1;text-shadow:0 2px 14px rgba(0,0,0,.25);margin:0 0 1em;line-height:1.25}
       .cg1{background:linear-gradient(130deg,#1d4ed8,#7c3aed)}
       .cg2{background:linear-gradient(130deg,#0e7490,#2563eb 60%,#7c3aed)}
       .cg3{background:linear-gradient(130deg,#166534,#0e7490 65%,#2563eb)}
@@ -494,6 +498,7 @@
     </style>
   </head>
   <body>
+    <a class="skip-link" href="#about">Skip to content</a>
     <!-- ================= NAV ================= -->
     <nav id="nav">
       <div class="wrap nav-inner">
@@ -553,9 +558,9 @@
             <a class="btn btn-outline" href="#contact">Let's Talk</a>
           </div>
           <div class="hero-stats hero-in d6">
-            <div class="hero-stat"><div class="num"><span class="count" data-count="10">0</span>+</div><div class="lbl">Apps Built</div></div>
-            <div class="hero-stat"><div class="num"><span class="count" data-count="90">0</span>+</div><div class="lbl">Public Repos</div></div>
-            <div class="hero-stat"><div class="num"><span class="count" data-count="70">0</span>+</div><div class="lbl">Data Projects</div></div>
+            <div class="hero-stat"><div class="num"><span class="count" data-count="10">10</span>+</div><div class="lbl">Apps Built</div></div>
+            <div class="hero-stat"><div class="num"><span class="count" data-count="90">90</span>+</div><div class="lbl">Public Repos</div></div>
+            <div class="hero-stat"><div class="num"><span class="count" data-count="70">70</span>+</div><div class="lbl">Data Projects</div></div>
           </div>
         </div>
         <div class="hero-photo-wrap">
@@ -626,14 +631,14 @@
         <div class="skills-grid">
           <div class="skill-card reveal"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></div><h3>Python</h3><p>Data analysis, automation &amp; scripting</p><div class="skill-bar"><i></i></div></div>
           <div class="skill-card reveal d1"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></div><h3>SQL</h3><p>Queries, joins &amp; data modelling</p><div class="skill-bar"><i></i></div></div>
-          <div class="skill-card reveal d2"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H7a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2 2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h1M16 3h1a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2 2 2 0 0 0-2 2v4a2 2 0 0 1-2 2h-1"/></svg></div><h3>JavaScript</h3><p>Modern ES6+, DOM &amp; async</p><div class="skill-bar"><i></i></div></div>
-          <div class="skill-card reveal d3"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><path d="M6 6.5h.01M6 17.5h.01"/></svg></div><h3>Node.js</h3><p>APIs, servers &amp; SQLite apps</p><div class="skill-bar"><i></i></div></div>
-          <div class="skill-card reveal"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-5-6-5M12 19h8"/></svg></div><h3>HTML5</h3><p>Semantic, accessible markup</p><div class="skill-bar"><i></i></div></div>
-          <div class="skill-card reveal d1"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".8"/><circle cx="17.5" cy="10.5" r=".8"/><circle cx="8.5" cy="7.5" r=".8"/><circle cx="6.5" cy="12.5" r=".8"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10a2.5 2.5 0 0 0 2.5-2.5c0-.6-.24-1.2-.65-1.65-.4-.45-.65-1.05-.65-1.65a2.5 2.5 0 0 1 2.5-2.5H18a4 4 0 0 0 4-4c0-4.4-4.5-8-10-8Z"/></svg></div><h3>CSS3</h3><p>Layout, animation, design systems</p><div class="skill-bar"><i></i></div></div>
-          <div class="skill-card reveal d2"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="8" r="3"/><path d="M6 9v6M18 11a9 9 0 0 1-9 9"/></svg></div><h3>Git</h3><p>Version control &amp; branching</p><div class="skill-bar"><i></i></div></div>
-          <div class="skill-card reveal d3"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></div><h3>GitHub</h3><p>90+ public repos &amp; collaboration</p><div class="skill-bar"><i></i></div></div>
-          <div class="skill-card reveal"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Power BI</h3><p>DAX measures, star-schema models &amp; dashboards</p><div class="skill-bar"><i></i></div></div>
-          <div class="skill-card reveal d1"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></div><h3>Excel &amp; Sheets</h3><p>Dashboards, formulas &amp; automation</p><div class="skill-bar"><i></i></div></div>
+          <div class="skill-card reveal d2"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Power BI</h3><p>DAX measures, star-schema models &amp; dashboards</p><div class="skill-bar"><i></i></div></div>
+          <div class="skill-card reveal d3"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></div><h3>Excel &amp; Sheets</h3><p>Dashboards, formulas &amp; automation</p><div class="skill-bar"><i></i></div></div>
+          <div class="skill-card reveal"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H7a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2 2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h1M16 3h1a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2 2 2 0 0 0-2 2v4a2 2 0 0 1-2 2h-1"/></svg></div><h3>JavaScript</h3><p>Modern ES6+, DOM &amp; async</p><div class="skill-bar"><i></i></div></div>
+          <div class="skill-card reveal d1"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><path d="M6 6.5h.01M6 17.5h.01"/></svg></div><h3>Node.js</h3><p>APIs, servers &amp; SQLite apps</p><div class="skill-bar"><i></i></div></div>
+          <div class="skill-card reveal d2"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-5-6-5M12 19h8"/></svg></div><h3>HTML5</h3><p>Semantic, accessible markup</p><div class="skill-bar"><i></i></div></div>
+          <div class="skill-card reveal d3"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".8"/><circle cx="17.5" cy="10.5" r=".8"/><circle cx="8.5" cy="7.5" r=".8"/><circle cx="6.5" cy="12.5" r=".8"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10a2.5 2.5 0 0 0 2.5-2.5c0-.6-.24-1.2-.65-1.65-.4-.45-.65-1.05-.65-1.65a2.5 2.5 0 0 1 2.5-2.5H18a4 4 0 0 0 4-4c0-4.4-4.5-8-10-8Z"/></svg></div><h3>CSS3</h3><p>Layout, animation, design systems</p><div class="skill-bar"><i></i></div></div>
+          <div class="skill-card reveal"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="8" r="3"/><path d="M6 9v6M18 11a9 9 0 0 1-9 9"/></svg></div><h3>Git</h3><p>Version control &amp; branching</p><div class="skill-bar"><i></i></div></div>
+          <div class="skill-card reveal d1"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></div><h3>GitHub</h3><p>90+ public repos &amp; collaboration</p><div class="skill-bar"><i></i></div></div>
         </div>
       </div>
     </section>
@@ -652,8 +657,19 @@
           <button class="filter-btn" data-filter="data">Data</button>
         </div>
         <div class="projects-grid" id="projectsGrid">
+          <article class="project-card reveal" data-cat="data">
+            <div class="cover cg8"><span class="cover-tag">Data · Flagship</span><div class="cover-title">E-commerce Revenue, Cohort &amp; Churn</div></div>
+            <div class="project-body">
+              <h3>E-commerce Revenue, Cohort &amp; Churn Analysis</h3>
+              <p>98,199 real Olist orders analysed end to end — BRL 13.49M revenue, 69.99% churn, 611 saveable repeat buyers worth BRL 168,541. SQL star schema, Python and Power BI, 564 checks.</p>
+              <div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Power BI</span></div>
+              <div class="project-links">
+                <a class="plink" href="https://github.com/mhkh-stock/f1-ecommerce-revenue-cohort-churn" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
           <article class="project-card reveal" data-cat="web">
-            <div class="cover cg1"><span class="cover-tag">Web App · Live</span><h3>Loan Payback Calculator</h3></div>
+            <div class="cover cg1"><span class="cover-tag">Web App · Live</span><div class="cover-title">Loan Payback Calculator</div></div>
             <div class="project-body">
               <h3>Loan Payback Calculator</h3>
               <p>Shows the real total cost and late fees for Easypaisa, JazzCash and Daraz loans — before you borrow.</p>
@@ -665,7 +681,7 @@
             </div>
           </article>
           <article class="project-card reveal d1" data-cat="web">
-            <div class="cover cg2"><span class="cover-tag">Web App · Live</span><h3>Ciral</h3></div>
+            <div class="cover cg2"><span class="cover-tag">Web App · Live</span><div class="cover-title">Ciral</div></div>
             <div class="project-body">
               <h3>Ciral — E-Commerce Store</h3>
               <p>Online store for Pakistan with admin panel — COD, JazzCash &amp; Easypaisa.</p>
@@ -677,7 +693,7 @@
             </div>
           </article>
           <article class="project-card reveal d2" data-cat="web">
-            <div class="cover cg3"><span class="cover-tag">Web App · Live</span><h3>Mandi Price Intelligence</h3></div>
+            <div class="cover cg3"><span class="cover-tag">Web App · Live</span><div class="cover-title">Mandi Price Intelligence</div></div>
             <div class="project-body">
               <h3>Mandi Price Intelligence</h3>
               <p>Daily wholesale mandi rates across Pakistan, district by district, with Urdu units.</p>
@@ -689,7 +705,7 @@
             </div>
           </article>
           <article class="project-card reveal" data-cat="web">
-            <div class="cover cg4"><span class="cover-tag">Web App · Live</span><h3>Bijli Map</h3></div>
+            <div class="cover cg4"><span class="cover-tag">Web App · Live</span><div class="cover-title">Bijli Map</div></div>
             <div class="project-body">
               <h3>Bijli Map</h3>
               <p>District load-shedding schedules for 168 districts of Pakistan.</p>
@@ -701,7 +717,7 @@
             </div>
           </article>
           <article class="project-card reveal d1" data-cat="web">
-            <div class="cover cg5"><span class="cover-tag">Web App · Live</span><h3>FoodScope</h3></div>
+            <div class="cover cg5"><span class="cover-tag">Web App · Live</span><div class="cover-title">FoodScope</div></div>
             <div class="project-body">
               <h3>FoodScope</h3>
               <p>Food-vendor directory with PKR menus, galleries, ratings and reviews.</p>
@@ -713,7 +729,7 @@
             </div>
           </article>
           <article class="project-card reveal d2" data-cat="data">
-            <div class="cover cg6"><span class="cover-tag">Data · Machine Learning</span><h3>Titanic Survival Prediction</h3></div>
+            <div class="cover cg6"><span class="cover-tag">Data · Machine Learning</span><div class="cover-title">Titanic Survival Prediction</div></div>
             <div class="project-body">
               <h3>Titanic Survival Prediction</h3>
               <p>Logistic Regression, 85.5% accuracy, ROC-AUC 0.876 — full lifecycle with data-quality checks and report.</p>
@@ -723,19 +739,8 @@
               </div>
             </div>
           </article>
-          <article class="project-card reveal" data-cat="data">
-            <div class="cover cg8"><span class="cover-tag">Data · Flagship</span><h3>E-commerce Revenue, Cohort &amp; Churn</h3></div>
-            <div class="project-body">
-              <h3>E-commerce Revenue, Cohort &amp; Churn Analysis</h3>
-              <p>98,199 real Olist orders analysed end to end — BRL 13.49M revenue, 69.99% churn, 611 saveable repeat buyers worth BRL 168,541. SQL star schema, Python and Power BI, 564 checks.</p>
-              <div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Power BI</span></div>
-              <div class="project-links">
-                <a class="plink" href="https://github.com/mhkh-stock/f1-ecommerce-revenue-cohort-churn" target="_blank" rel="noopener">GitHub</a>
-              </div>
-            </div>
-          </article>
-          <article class="project-card reveal" data-cat="data">
-            <div class="cover cg7"><span class="cover-tag">Data · 70+ Projects</span><h3>Data Analyst Portfolio</h3></div>
+                    <article class="project-card reveal" data-cat="data">
+            <div class="cover cg7"><span class="cover-tag">Data · 70+ Projects</span><div class="cover-title">Data Analyst Portfolio</div></div>
             <div class="project-body">
               <h3>Data Analyst Portfolio</h3>
               <p>70+ data projects — Excel, SQL, Python, Power BI — each with its pipeline, data-quality checks and documentation. One structure, so any project can be picked up and run in minutes.</p>
@@ -759,7 +764,7 @@
         <div class="timeline">
           <div class="timeline-item reveal">
             <div class="timeline-card">
-              <span class="timeline-date">2026 — Present</span>
+              <span class="timeline-date">2026</span>
               <h3>Data Analyst Intern</h3>
               <div class="org">Arch Technologies</div>
               <p>Month 1: Titanic survival classification (85.5% accuracy) and AAPL stock forecasting — full report, code and repos delivered.</p>
@@ -771,7 +776,7 @@
               <span class="timeline-date">Dec 2026 — Jan 2027</span>
               <h3>Data Analytics Intern</h3>
               <div class="org">CodeAlpha</div>
-              <p>Exploratory data analysis and data visualisation on real datasets — code on GitHub, findings presented in a short video and a LinkedIn post.</p>
+              <p>Exploratory data analysis and data visualisation on real datasets — code on GitHub, with a short video explanation and LinkedIn post to follow.</p>
               <div class="tags"><span class="tag">Python</span><span class="tag">EDA</span><span class="tag">Data Visualisation</span></div>
             </div>
           </div>
@@ -796,12 +801,12 @@
           <h2>How I can <span class="grad-text">help</span></h2>
         </div>
         <div class="services-grid">
-          <div class="service-card reveal"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div><h3>Web App Development</h3><p>Complete apps — from idea to a live link: stores, directories, dashboards and tools.</p></div>
-          <div class="service-card reveal d1"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15v3M12 10v8M17 6v12"/></svg></div><h3>Data Analysis</h3><p>Clean data, honest numbers, clear dashboards — Excel, SQL, Python and Power BI.</p></div>
+          <div class="service-card reveal"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15v3M12 10v8M17 6v12"/></svg></div><h3>Data Analysis</h3><p>Clean data, honest numbers, clear dashboards — Excel, SQL, Python and Power BI.</p></div>
+          <div class="service-card reveal d1"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg></div><h3>Dashboards &amp; Reports</h3><p>Reports and one-pagers that show what matters — with every number checked three ways.</p></div>
           <div class="service-card reveal d2"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4.5"/></svg></div><h3>Data Cleaning &amp; Quality</h3><p>Messy data made usable — duplicates, broken dates and silent errors found, fixed, and reported, with checks that keep it clean.</p></div>
-          <div class="service-card reveal"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div><h3>API &amp; Backend Integration</h3><p>Node.js backends, SQLite data, and APIs that connect your product to the tools it needs.</p></div>
-          <div class="service-card reveal d1"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><rect x="2" y="6" width="3" height="12" rx="1"/><rect x="19" y="6" width="3" height="12" rx="1"/><path d="M12 18h.01"/></svg></div><h3>Responsive Design</h3><p>Layouts that feel native on every screen, from mobile to ultra-wide.</p></div>
-          <div class="service-card reveal d2"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg></div><h3>Dashboards &amp; Reports</h3><p>Reports and one-pagers that show what matters — with every number checked three ways.</p></div>
+          <div class="service-card reveal"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div><h3>Web App Development</h3><p>Complete apps — from idea to a live link: stores, directories, dashboards and tools.</p></div>
+          <div class="service-card reveal d1"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div><h3>API &amp; Backend Integration</h3><p>Node.js backends, SQLite data, and APIs that connect your product to the tools it needs.</p></div>
+          <div class="service-card reveal d2"><div class="skill-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><rect x="2" y="6" width="3" height="12" rx="1"/><rect x="19" y="6" width="3" height="12" rx="1"/><path d="M12 18h.01"/></svg></div><h3>Responsive Design</h3><p>Layouts that feel native on every screen, from mobile to ultra-wide.</p></div>
         </div>
       </div>
     </section>
@@ -827,7 +832,7 @@
             <a class="btn btn-outline" href="#contact">Let's Talk</a>
           </div>
           <div class="plan-card featured reveal d1">
-            <span class="plan-badge">Most Popular</span>
+            <span class="plan-badge">Start Here</span>
             <div class="plan-kind">Freelance Project</div>
             <h3>Built For You</h3>
             <p>A dashboard, data pipeline or web tool built for you.</p>
@@ -965,7 +970,7 @@
           <div>
             <h4>Skills</h4>
             <div class="footer-tags">
-              <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Git &amp; GitHub</span><span class="tag">Tableau</span><span class="tag">Excel &amp; Sheets</span><span class="tag">Power BI</span>
+              <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">Excel &amp; Sheets</span><span class="tag">Tableau</span><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Git &amp; GitHub</span>
             </div>
           </div>
         </div>
@@ -986,7 +991,7 @@
       <div class="resume-toolbar">
         <button class="btn btn-grad btn-sm" id="downloadResume">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
-          Download Resume
+          Print / Save as PDF
         </button>
         <button class="btn btn-outline btn-sm" id="closeResume" style="background:rgba(10,10,20,.5);color:#fff;border-color:rgba(255,255,255,.35)">✕ Close</button>
       </div>
@@ -1011,7 +1016,7 @@
         <h2>Experience</h2>
         <div class="r-item">
           <h3>Data Analyst Intern — Arch Technologies</h3>
-          <div class="r-meta">2026 — Present</div>
+          <div class="r-meta">2026</div>
           <ul>
             <li>Titanic survival classification with Logistic Regression — 85.5% accuracy, ROC-AUC 0.876, with data-quality checks and a full report.</li>
             <li>AAPL stock forecasting — full report, code and repositories delivered.</li>
@@ -1021,7 +1026,7 @@
           <h3>Data Analytics Intern — CodeAlpha</h3>
           <div class="r-meta">Dec 2026 — Jan 2027</div>
           <ul>
-            <li>Exploratory data analysis and data visualisation projects, published on GitHub with video explanations.</li>
+            <li>Exploratory data analysis and data visualisation projects published on GitHub, with video explanations to follow.</li>
           </ul>
         </div>
         <div class="r-item">
@@ -1032,6 +1037,10 @@
           </ul>
         </div>
         <h2>Selected Projects</h2>
+        <div class="r-item">
+          <h3>E-commerce Revenue, Cohort &amp; Churn Analysis (Flagship)</h3>
+          <p>98,199 real Olist orders — BRL 13.49M revenue, 69.99% churn, 611 saveable repeat buyers. SQL star schema, Python, Power BI, 564 checks. github.com/mhkh-stock/f1-ecommerce-revenue-cohort-churn</p>
+        </div>
         <div class="r-item">
           <h3>Loan Payback Calculator</h3>
           <p>Real total cost and late fees for Easypaisa, JazzCash and Daraz loans. Live: mhkh-stock.github.io/loan-payback-calculator</p>
@@ -1055,7 +1064,7 @@
 
         <h2>Skills</h2>
         <div class="r-skills">
-          <span>Python</span><span>SQL</span><span>JavaScript</span><span>Node.js</span><span>HTML5</span><span>CSS3</span><span>Git</span><span>GitHub</span><span>Tableau</span><span>Excel &amp; Sheets</span><span>Power BI</span><span>Machine Learning</span>
+          <span>Python</span><span>SQL</span><span>Power BI</span><span>Excel &amp; Sheets</span><span>Tableau</span><span>JavaScript</span><span>Node.js</span><span>HTML5</span><span>CSS3</span><span>Git</span><span>GitHub</span><span>Machine Learning</span>
         </div>
       </div>
     </div>
@@ -1087,9 +1096,15 @@
           }
         }
 
-        /* ---------- theme toggle ---------- */
+        /* ---------- theme toggle (remembered) ---------- */
+        try {
+          var savedTheme = localStorage.getItem("hashir-theme");
+          if (savedTheme === "light" || savedTheme === "dark") root.setAttribute("data-theme", savedTheme);
+        } catch (e) {}
         document.getElementById("themeToggle").addEventListener("click", function(){
-          root.setAttribute("data-theme", root.getAttribute("data-theme") === "dark" ? "light" : "dark");
+          var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+          root.setAttribute("data-theme", next);
+          try { localStorage.setItem("hashir-theme", next); } catch (e) {}
         });
 
         /* ---------- nav scroll state ---------- */
@@ -1244,29 +1259,7 @@
         document.getElementById("closeResume").addEventListener("click", closeResume);
         overlay.addEventListener("click", function(e){ if (e.target === overlay) closeResume(); });
         document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeResume(); });
-        document.getElementById("downloadResume").addEventListener("click", function(){
-          var sheet = overlay.querySelector(".resume-sheet");
-          var css = "body{font-family:Georgia,'Times New Roman',serif;margin:0;background:#fff;color:#17172a}"
-            + ".resume-sheet{max-width:820px;margin:0 auto;padding:48px 52px;font-size:15px;line-height:1.6}"
-            + "h1{font-size:30px;margin:0}h2{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#4f46e5;border-bottom:2px solid #e6e6f2;padding-bottom:7px;margin:28px 0 12px}"
-            + "h3{font-size:16px;margin:0 0 2px}.r-role{font-weight:700;color:#6d28d9;font-size:16px;margin:4px 0 8px}"
-            + ".r-contact{color:#55556e;font-size:13px;display:flex;flex-wrap:wrap;gap:4px 16px}"
-            + ".r-meta{color:#6d6d86;font-size:13px;font-weight:700}.r-item{margin-bottom:14px}"
-            + "p,li{color:#3c3c55}ul{margin:6px 0 0;padding-left:18px}"
-            + ".r-skills{display:flex;flex-wrap:wrap;gap:8px}.r-skills span{background:#eef0fb;border:1px solid #dcdcf0;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}";
-          var doc = "<!doctype html><html lang='en'><head><meta charset='utf-8'>"
-            + "<title>Muhammad Hashir — Resume</title><style>" + css + "</style></head><body>"
-            + sheet.outerHTML + "</body></html>";
-          var blob = new Blob([doc], { type: "text/html" });
-          var url = URL.createObjectURL(blob);
-          var a = document.createElement("a");
-          a.href = url;
-          a.download = "Muhammad-Hashir-Resume.html";
-          document.body.appendChild(a);
-          a.click();
-          a.remove();
-          setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
-        });
+        document.getElementById("downloadResume").addEventListener("click", function(){ window.print(); });
       })();
     </script>
   </body>
