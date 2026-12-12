@@ -40,3 +40,9 @@ Open to data analyst internships and freelance data work.
 ## License
 
 All rights reserved. This repository is public for viewing only — see `LICENSE`.
+
+## Updates
+
+This site has a built-in Update feature (`update.js` + `version.json`, current version 1.1.0). Visitors are notified in-page when a newer version is published, and can also tap **Check for updates** in the footer.
+
+**On every push that changes the site:** bump the version in both `version.json` (`version`) and `update.js` (`APP_VERSION`) — e.g. `1.1.0` → `1.1.1` for a small fix, `1.2.0` for new content — and update `buildDate`/`notes` in `version.json`. Pushing to `main` auto-publishes via GitHub Pages; visitors on the old version will then see the update banner.
