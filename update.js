@@ -1,11 +1,11 @@
-/* Portfolio — Update feature (v1.1.0)
+/* Portfolio — Update feature (v1.2.0)
    Checks version.json (next to this script) on load and every 30 minutes.
    If a newer version is published, shows a small banner; "Update now"
    clears caches/service workers and reloads with a cache-busting ?v=.
    Footer chip lets visitors check manually. No dependencies, inline styles. */
 (function () {
   "use strict";
-  var APP_VERSION = "1.1.0";
+  var APP_VERSION = "1.2.0";
   var CHECK_INTERVAL_MS = 30 * 60 * 1000;
   var dismissedVersion = null;
   var latestSeen = null;
