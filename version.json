@@ -1,6 +1,6 @@
 {
   "app": "Portfolio",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "buildDate": "2026-12-18",
-  "notes": "Sequence arranged: Flagship 3 card added, DQ app and 87-project library first, counts updated."
+  "notes": "Flagship 3 re-audit: 1,358 checks."
 }
