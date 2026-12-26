@@ -1,6 +1,6 @@
 {
   "app": "Portfolio",
-  "version": "1.4.2",
+  "version": "1.5.0",
   "buildDate": "2026-12-26",
-  "notes": "Project counts updated to 102 data projects; update-version sync fixed."
+  "notes": "KPI Command Center live card + 102 projects (62 packs, 38 minis, Mini #38)."
 }
