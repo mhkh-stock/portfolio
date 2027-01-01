@@ -1,6 +1,6 @@
 {
   "app": "Portfolio",
-  "version": "1.7.0",
-  "buildDate": "2026-12-31",
-  "notes": "112 projects (69 packs P1-P69, 41 minis); P69 credit risk + Mini #41 API ingestion live."
+  "version": "1.8.0",
+  "buildDate": "2027-01-01",
+  "notes": "114 projects (70 packs P1-P70, 42 minis); P70 healthcare no-show + Mini #42 SQL string functions live."
 }
