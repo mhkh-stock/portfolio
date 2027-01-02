@@ -1,6 +1,6 @@
 {
   "app": "Portfolio",
-  "version": "1.8.0",
-  "buildDate": "2027-01-01",
-  "notes": "114 projects (70 packs P1-P70, 42 minis); P70 healthcare no-show + Mini #42 SQL string functions live."
+  "version": "1.9.0",
+  "buildDate": "2027-01-02",
+  "notes": "115 projects (70 packs P1-P70, 43 minis); A2 Funnel & Experiment Analytics Platform live v1.0.0 + Mini #43 SQL pivot/unpivot live."
 }
